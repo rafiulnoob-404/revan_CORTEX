@@ -1,0 +1,70 @@
+agent/
+|
+|-- main.py              FastAPI: agents, sessions (+delete), chat, events (polling), sudo, stop, files (+delete), upload;
+|                        loads modules (tools + routers) and applies the tunnel guard
+|-- cli.py               terminal client (same chats and agents as the UI)
+|-- preview_api.py       /preview/<session-id>/<path>: serves only that chat's files (PDF inline)
+|-- start.sh, requirements.txt, .env.example, README.md, structure.txt
+|
+|-- revan/               AGENT: general (coding, automation, research)   <- profile only
+|   |-- agent.json       name, role, colour, default
+|   `-- prompt.md        its system prompt  ({{CORE}} = shared/prompts/core.md)
+|-- orion/               AGENT: business operations (Facebook, customers, orders)   <- profile only
+|   |-- agent.json
+|   `-- prompt.md
+|   (new agent = new folder with agent.json + prompt.md; model: OMNIROUTE_MODEL_<KEY>)
+|
+|-- business/            MODULE: Facebook business (plugs into every agent)
+|   |-- module.json      tools, router, prompt, public_paths, customer_tools
+|   |-- prompt.md        text added to every agent prompt
+|   |-- fb_trigger.py    Messenger webhook, owner endpoint (/api/fb-owner), status page (/fb)
+|   |-- customers.py     per-customer Markdown memory (customers/<psid>.md): merge, owner-only terms, orders table
+|   |-- context.py       what the model gets per turn: memory status line; file + last chats only when needed
+|   |-- catalog.py       products.csv read row by row; product code -> row, search, picture file by code
+|   |-- orders.py        order pricing on the server, stock, orders/orders.csv, receipt, live feed for the dashboard
+|   |-- orders_api.py    admin dashboard API (/api/orders..., /api/customers...)
+|   |-- vision.py        customer pictures: barcode scanner first, OCR as fallback
+|   |-- netfetch.py      safe image downloads
+|   |-- import_images.py downloads the picture URLs of products.csv into products/images/<code>.jpg
+|   |-- tools/           fb_common.py + fb_read_rules, fb_send_reply, fb_send_image, fb_get_status,
+|   |                    customer_memory.py (get_customer_memory, get_recent_chats), order_tools.py,
+|   |                    csv_tools.py (csv_read_rows: product search/CSV, owner orders), fb_page_tools.py
+|   |                    (feed, comments, posts: owner only)
+|   |-- data/            config/    rules.md, pricing.json, receipt.<lang>.txt, fallback.json, memory_triggers.json
+|   |                    products/  products.csv (code,name,price,stock,category,description,image) + images/<code>.jpg
+|   |                    orders/    orders.csv (one row per order) + receipts/<order id>.txt
+|   |                    customers/ <psid>.md   chats/ <psid>.json   uploads/<psid>/ (pictures customers sent)
+|   |                    fb_sessions.json
+|   `-- *_GUIDE.md, WEBHOOK_CALLBACK_URL.md, CLOUDFLARED_FIX.md, requirements.txt
+|
+|-- tests/               replay_logs.py (offline replay of the two session logs, 128 checks), ui_smoke.js (jsdom)
+|
+|-- shared/              EVERYTHING COMMON (every agent and module uses it)
+|   |-- agent.py         the one engine: tool loop, run_command with sudo pause, turn summary
+|   |-- agents.py        discovers agent profiles; model per agent; prompt assembly
+|   |-- modules.py       discovers modules; loads tools, mounts routers, collects prompt text and skills
+|   |-- memory.py        model-free turn summaries and context messages
+|   |-- llm.py           client, thinking parser, non-streaming tool loop
+|   |-- chat.py          chats + one turn (per-chat lock, turn_done), delete_session
+|   |-- runner.py        runs a turn in a background thread; poll(sid, after)
+|   |-- settings.py      .env -> Settings
+|   |-- prompts/core.md  common operating rules ({{CHAT_DIR}} {{SCRIPTS_DIR}} {{WORKSPACE}} {{SKILLS}} {{LARGE_TOKENS}} {{MODULES}})
+|   |-- tools/           all common tools, auto-registered: base.py, bash_runner.py, ocr.py, chunked.py,
+|   |                    skills_tool.py, web_search.py, scrape_url.py, search_content.py
+|   |-- skills/          bash/, demo/  (skill.md each)
+|   `-- scripts/         ready-made scripts: run only
+|
+|-- workspace/chat/<id>/ one folder per chat = agent cwd (.session.json, .meta.json, .work/<job>/)
+`-- static/              UI: index.html, css/app.css (Classic, Forest, Blue), js/ core, chat, theme, viewer, nav, markdown, highlight
+
+Events (polled from /api/events?session=<id>&after=<n>); sender = agent key:
+  thinking, thought, tool_start, tool_end, sudo_request, sudo_resolved, final, stopped, error, summary_created, turn_done
+
+API:
+  GET  /api/agents
+  POST /api/session?agent=<key>, GET /api/sessions, GET /api/session/<id>, DELETE /api/session/<id>
+  POST /api/chat {session, text, agent}, GET /api/events, POST /api/sudo, POST /api/stop
+  DELETE /api/file?session=<id>&path=<file>
+  business module: GET/POST /webhook (public), GET /api/fb-owner?text=, GET /fb
+  orders (local only): GET /api/orders, GET /api/orders/events?after= (long-poll), POST /api/orders/<id>/status,
+    POST /api/orders/read, GET /api/orders/<id>/receipt, POST /api/orders/<id>/receipt/resend, GET /api/customers[/<psid>]
