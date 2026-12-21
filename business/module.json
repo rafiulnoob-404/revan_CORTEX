@@ -1,0 +1,23 @@
+{
+  "name": "business",
+  "tools": "tools",
+  "router": [
+    "fb_trigger:fb_router",
+    "orders_api:orders_router"
+  ],
+  "prompt": "prompt.md",
+  "public_paths": [
+    "/webhook"
+  ],
+  "customer_tools": [
+    "fb_read_rules",
+    "fb_send_reply",
+    "fb_send_image",
+    "get_customer_memory",
+    "get_recent_chats",
+    "update_customer_memory",
+    "place_order",
+    "csv_read_rows",
+    "ocr"
+  ]
+}

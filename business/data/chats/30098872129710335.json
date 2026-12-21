@@ -1,0 +1,44 @@
+{
+  "psid": "30098872129710335",
+  "name": null,
+  "messages": [
+    {
+      "role": "user",
+      "text": ".",
+      "time": "2026-12-10 21:57"
+    },
+    {
+      "role": "agent",
+      "text": "Hello! How can I help you today?",
+      "time": "2026-12-10 21:57"
+    },
+    {
+      "role": "user",
+      "text": "Give me rafiul",
+      "time": "2026-12-10 21:58"
+    },
+    {
+      "role": "agent",
+      "text": "Could you please tell me a little more? Are you looking for a product, or would you like help with an order?",
+      "time": "2026-12-10 21:58"
+    },
+    {
+      "role": "owner",
+      "text": "শুভ জন্মদিন! 🎂 আপনার জন্মদিন উপলক্ষে আমাদের পক্ষ থেকে অনেক শুভেচ্ছা। আপনার জন্য পণ্যের ওপর ২০% বিশেষ ছাড় দেওয়া হয়েছে। আজই পছন্দের পণ্যটি বেছে নিন, আমরা সাহায্য করব।",
+      "time": "2026-12-10 21:58"
+    },
+    {
+      "role": "owner",
+      "text": "[image sent] Wireless Earbuds (P001) Wireless Earbuds - Bluetooth 5.0, 10-hour battery, in-ear, built-in mic. দাম ৳1200, আপনার 20% ছাড়ে ৳960।",
+      "time": "2026-12-10 22:04"
+    },
+    {
+      "role": "owner",
+      "text": "[image sent] Power Bank 10000mAh (P003) Power Bank 10000mAh - 18W fast charging, dual USB, Type-C input. দাম ৳900, আপনার 20% ছাড়ে ৳720।",
+      "time": "2026-12-10 22:04"
+    }
+  ],
+  "created_at": "2026-12-10 21:57",
+  "last_seen": "2026-12-10 22:04",
+  "total": 7
+}

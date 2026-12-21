@@ -1,0 +1,11 @@
+{
+  "gap_minutes": 60,
+  "recent_chats": 8,
+  "patterns": {
+    "confirmation": "^\\s*(ok|okay|yes|y|yep|yeah|sure|confirm|confirmed|done|haan|han|ji|thik ache|ঠিক আছে|হ্যাঁ|হ্যা|জি|কনফার্ম)\\b",
+    "price_or_offer": "discount|offer|price|dam\\b|daam|koma|kom\\b|delivery charge|charge|bargain|%|দাম|ছাড়|অফার|কমান|কম\\b|ডিসকাউন্ট",
+    "order_or_contact": "order|address|phone|number|nambar|cod\\b|advance|bkash|nagad|ঠিকানা|ফোন|নাম্বার|অর্ডার|ক্যাশ",
+    "history": "same as|last time|previous|before|again|ager|আগের|আবার|সেই",
+    "phone_number": "01[3-9]\\d{8}"
+  }
+}

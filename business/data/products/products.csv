@@ -1,0 +1,9 @@
+code,name,price,stock,category,description,image
+P001,Wireless Earbuds,1200,15,electronics,"Bluetooth 5.0, 10-hour battery backup, in-ear, built-in mic",https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600
+P002,Smart Watch,2500,8,wearable,"Heart rate monitor, step count, sleep tracking, IP67 waterproof, call notification",https://images.unsplash.com/photo-1546868871-7041f79a55e7?w=600
+P003,Power Bank 10000mAh,900,20,electronics,"10000mAh, fast charging 18W, dual USB, Type-C input",https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600
+P004,Mechanical Keyboard,1800,5,accessories,"Blue switch, RGB backlight, full size, hot-swappable",https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600
+P005,Gaming Mouse,750,12,accessories,"7200 DPI, 6 buttons, RGB, lightweight 95g",https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600
+P006,USB-C Charger 65W,650,20,electronics,"GaN charging, PD 65W, dual port, works with laptop and phone",https://images.unsplash.com/photo-1583863788434-e58a3633020f?w=600
+P007,Laptop Stand,550,18,accessories,"Aluminum, foldable, ergonomic, 6 height levels",https://images.unsplash.com/photo-1521122842344-251958c6adc4?w=600
+P008,Wireless Mouse,480,30,accessories,"Silent click, 2.4GHz, USB receiver, 12-month battery",https://images.unsplash.com/photo-1615663244936-7a85723e7f1a?w=600

@@ -1,0 +1,22 @@
+*{shop} — Order receipt*
+Order no: {order_id}
+Date: {date}
+
+Name: {name}
+Phone: {phone}
+Address: {address}
+
+Items:
+{items}
+
+Subtotal: {subtotal} {currency}
+[discount] Discount ({discount_pct}%): -{discount} {currency}
+Delivery: {delivery} {currency}
+*Total: {total} {currency}*
+
+[cod] Payment: Cash on Delivery
+[advance] Payment: Advance (bKash/Nagad)
+[express] Delivery: same day (inside Dhaka)
+[note] Note: {note}
+
+Thank you! We received your order and will confirm it shortly.

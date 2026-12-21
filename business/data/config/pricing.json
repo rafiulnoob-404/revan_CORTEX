@@ -1,0 +1,8 @@
+{
+  "shop_name": "CORTEX Shop",
+  "currency": "BDT",
+  "delivery": {"inside_dhaka": 60, "outside_dhaka": 120, "express_dhaka": 150},
+  "advance_delivery_discount_pct": 10,
+  "default_language": "bn",
+  "duplicate_window_minutes": 15
+}

@@ -1,0 +1,309 @@
+{
+  "psid": "30099676469721097",
+  "name": "Rafiul Islam",
+  "messages": [
+    {
+      "role": "user",
+      "text": "hi",
+      "time": "2026-12-07 21:16"
+    },
+    {
+      "role": "agent",
+      "text": "Error: LLM Error: groq/openai/gpt-oss-120b: model — [400]: invalid JSON schema for tool fb_read_rules, tools[11].function.parameters: `additionalProperties:false` must be set on every object (HTTP 400); groq/openai/gpt-oss-20b: model — [400]: invalid JSON schema for tool fb_read_rules, tools[11].function.parameters: `additionalProperties:false` must be set on every object (HTTP 400)",
+      "time": "2026-12-07 21:16"
+    },
+    {
+      "role": "user",
+      "text": "hi",
+      "time": "2026-12-07 21:17"
+    },
+    {
+      "role": "agent",
+      "text": "Error: LLM Error: groq/openai/gpt-oss-120b: model — [400]: invalid JSON schema for tool fb_read_rules, tools[11].function.parameters: `additionalProperties:false` must be set on every object (HTTP 400); groq/openai/gpt-oss-20b: model — [400]: invalid JSON schema for tool fb_read_rules, tools[11].function.parameters: `additionalProperties:false` must be set on every object (HTTP 400)",
+      "time": "2026-12-07 21:17"
+    },
+    {
+      "role": "user",
+      "text": "hi",
+      "time": "2026-12-07 21:19"
+    },
+    {
+      "role": "agent",
+      "text": "Error: LLM Error: groq/openai/gpt-oss-120b: model — [400]: invalid JSON schema for tool fb_read_rules, tools[11].function.parameters: `additionalProperties:false` must be set on every object (HTTP 400); groq/openai/gpt-oss-20b: model — [400]: invalid JSON schema for tool fb_read_rules, tools[11].function.parameters: `additionalProperties:false` must be set on every object (HTTP 400)",
+      "time": "2026-12-07 21:19"
+    },
+    {
+      "role": "user",
+      "text": "hi",
+      "time": "2026-12-08 16:57"
+    },
+    {
+      "role": "agent",
+      "text": "Hi! How can I help you today?",
+      "time": "2026-12-08 16:57"
+    },
+    {
+      "role": "user",
+      "text": "hlw",
+      "time": "2026-12-08 16:59"
+    },
+    {
+      "role": "agent",
+      "text": "Hello! How can I assist you today?",
+      "time": "2026-12-08 16:59"
+    },
+    {
+      "role": "user",
+      "text": "tell the price of an earbuds",
+      "time": "2026-12-08 17:12"
+    },
+    {
+      "role": "agent",
+      "text": "Wireless Earbuds – ৳1,200 (15 units in stock). Let me know if you’d like to place an order!",
+      "time": "2026-12-08 17:12"
+    },
+    {
+      "role": "user",
+      "text": "tell the price of an earbuds",
+      "time": "2026-12-08 17:19"
+    },
+    {
+      "role": "agent",
+      "text": "Wireless Earbuds – ৳1,200 (15 units in stock). Let me know if you’d like to place an order!",
+      "time": "2026-12-08 17:19"
+    },
+    {
+      "role": "user",
+      "text": "how may products u have",
+      "time": "2026-12-08 17:19"
+    },
+    {
+      "role": "agent",
+      "text": "Here’s the                                                                                             \n\nSorry, seems ... \n\nIt looks like the image was sent? Let me know if you need more details or want to order!",
+      "time": "2026-12-08 17:19"
+    },
+    {
+      "role": "user",
+      "text": "i want to see other product",
+      "time": "2026-12-08 17:22"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "time": "2026-12-08 17:22"
+    },
+    {
+      "role": "user",
+      "text": "i want to see other product",
+      "time": "2026-12-08 17:22"
+    },
+    {
+      "role": "agent",
+      "text": "Here are some other items we have in stock:\n\n| Product | Price (৳) | Stock |\n|---------|----------|-------|\n| Smart Watch | 2,500 | 8 |\n| Power Bank 10,000 mAh | 900 | 20 |\n| Mechanical Keyboard | 1,800 | 5 |\n| Gaming Mouse | 750 | 12 |\n| USB‑C Charger 65W | 650 | 25 |\n| Laptop Stand | 550 | 18 |\n| Wireless Mouse | 480 | 30 |\n\nLet me know which product you’d like to see, and I’ll send you its photo and details!",
+      "time": "2026-12-08 17:22"
+    },
+    {
+      "role": "user",
+      "text": "polices tell bangla",
+      "time": "2026-12-08 17:23"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, আমাদের দোকানের নীতিমালা নিম্নরূপ:\n\n**দোকানের সময়**  \n- প্রতিদিন সকাল ৯:০০ টা থেকে রাত ১০:০০ টা পর্যন্ত খোলা থাকে।  \n- শুক্রবার দুপুর ১:০০ টা থেকে ৪:০০ টা পর্যন্ত জুমা প্রার্থনার জন্য বন্ধ থাকে।\n\n**ডেলিভারি**  \n- ঢাকা শহরের ভিতরে: ৬০ টাকা (১–২ দিনের মধ্যে ডেলিভারি)।  \n- ঢাকা শহরের বাইরে: ১২০ টাকা (৩–৫ দিনের মধ্যে ডেলিভারি)।  \n- এক্সপ্রেস ডেলিভারি (ঢাকা ভিতরে, একই দিন): ১৫০ টাকা।  \n- কুরিয়ার পার্টনার: Steadfast, RedX, Pathao।\n\n**পেমেন্ট**  \n- ক্যাশ অন ডেলিভারি (COD) – ঢাকা ও বাইরে উভয়ই গ্রহণযোগ্য।  \n- bKash: 017XX‑XXXXXX  \n- Nagad: 018XX‑XXXXXX  \n- অগ্রিম পেমেন্ট করলে ডেলিভারি চার্জে ১০ % ছাড় পাবেন।\n\n**রিটার্ন ও রিফান্ড**  \n- পণ্য গ্রহণের ৭ দিনের মধ্যে রিটার্ন করা যাবে।  \n- শর্ত: পণ্যটি অক্ষত, প্যাকেজিং সম্পূর্ণ থাকতে হবে।  \n- রিফান্ড ৭–১০ কর্মদিবসের মধ্যে প্রক্রিয়া করা হবে।  \n- ইলেকট্রনিক্সের ক্ষেত্রে, আনবক্স করা হলে (দোষী না হলে) রিটার্ন গ্রহণযোগ্য নয়।\n\n**ওয়ারেন্টি**  \n- ইলেকট্রনিক্স: ৬–১২ মাস (প্রোডাক্ট অনুযায়ী)।  \n- ওয়্যারলেস পারিফেরাল: ৩ মাস।  \n- ওয়ারেন্টি কভার করে ফ্রি সার্ভিস; পার্ট রিপ্লেসমেন্টে কিছু খরচ হতে পারে।\n\nকোনো প্রশ্ন থাকলে জানাবেন। ধন্যবাদ!",
+      "time": "2026-12-08 17:23"
+    },
+    {
+      "role": "user",
+      "text": "delivary charge komano jai na",
+      "time": "2026-12-08 17:24"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, ডেলিভারি চার্জে ১০ % ছাড় শুধুমাত্র **অগ্রিম পেমেন্ট** করলেই দেওয়া হয় (বিক্রেতার শর্ত অনুযায়ী)। অন্য কোনো ছাড় বা কমানো সম্ভব নয়। যদি অগ্রিম পেমেন্ট করতে চান, আমাদের bKash/Nagad নম্বর ব্যবহার করে পেমেন্ট করুন, তারপর ডেলিভারি চার্জে স্বয়ংক্রিয়ভাবে ১০ % ছাড় পাবেন। অন্য কোনো প্রশ্ন থাকলে জানাবেন!",
+      "time": "2026-12-08 17:24"
+    },
+    {
+      "role": "user",
+      "text": "onno kono offer",
+      "time": "2026-12-08 17:24"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, বর্তমানে আমাদের কাছে শুধুমাত্র অগ্রিম পেমেন্টের ক্ষেত্রে ডেলিভারি চার্জে ১০ % ছাড়ের অফার আছে। অন্য কোনো ডিসকাউন্ট বা বিশেষ অফার বর্তমানে নেই। যদি আপনি অন্য কোনো প্রোমোশন বা কাস্টম ডিলের বিষয়ে জানতে চান, আমি আপনার জন্য মালিককে জানাতে পারি; তিনি পরে আপনাকে যোগাযোগ করবেন। অন্য কোনো প্রশ্ন থাকলে জানাবেন!",
+      "time": "2026-12-08 17:24"
+    },
+    {
+      "role": "user",
+      "text": "tumi ke",
+      "time": "2026-12-08 17:24"
+    },
+    {
+      "role": "agent",
+      "text": "আমি আপনার অনলাইন শপের ফেসবুক সাইডের সহকারী, আপনার প্রশ্নের উত্তর, পণ্য দেখানো এবং অর্ডার নিতে এখানে আছি। কোনো পণ্য বা অর্ডার সম্পর্কে জানাতে চাইলে জানাবেন!",
+      "time": "2026-12-08 17:24"
+    },
+    {
+      "role": "user",
+      "text": "product price ki fixed",
+      "time": "2026-12-08 17:25"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, আমাদের পণ্যের দাম বর্তমানে ক্যাটালগে যেভাবে দেখানো আছে, সেভাবেই নির্ধারিত (fixed)। কোনো পরিবর্তন হলে ক্যাটালগ আপডেট করা হয়, তাই আপনি যখন অর্ডার করবেন তখন যে দাম দেখবেন সেটাই চূড়ান্ত। কোনো নির্দিষ্ট পণ্যের দাম জানতে চাইলে জানাবেন, আমি আবার নিশ্চিত করে জানাব। ধন্যবাদ!",
+      "time": "2026-12-08 17:25"
+    },
+    {
+      "role": "user",
+      "text": "oh price gulo aber dekhao list akare",
+      "time": "2026-12-08 17:26"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, আমাদের বর্তমান ক্যাটালগের সব পণ্যের দাম ও স্টক নিচে তালিকাভুক্ত করা হল:\n\n| পণ্য | দাম (৳) | স্টক |\n|------|--------|------|\n| Wireless Earbuds | ১,২০০ | ১৫ |\n| Smart Watch | ২,৫০০ | ৮ |\n| Power Bank 10,000 mAh | ৯০০ | ২০ |\n| Mechanical Keyboard | ১,৮০০ | ৫ |\n| Gaming Mouse | ৭৫০ | ১২ |\n| USB‑C Charger 65W | ৬৫০ | ২৫ |\n| Laptop Stand | ৫৫০ | ১৮ |\n| Wireless Mouse | ৪৮০ | ৩০ |\n\nযে পণ্যের ছবি দেখতে চান বা অর্ডার করতে চান, আমাকে জানাবেন!",
+      "time": "2026-12-08 17:26"
+    },
+    {
+      "role": "user",
+      "text": "ok",
+      "time": "2026-12-08 20:45"
+    },
+    {
+      "role": "agent",
+      "text": "ধন্যবাদ, রফিকুল ইসলাম! আপনি কোন পণ্যটি এবং কতটি quantity‑তে অর্ডার করতে চান? দয়া করে নিচের তথ্যগুলো শেয়ার করুন, যাতে আমরা অর্ডারটি নিশ্চিত করতে পারি:\n\n1. পূর্ণ নাম  \n2. ফোন নম্বর  \n3. ডেলিভারির পূর্ণ ঠিকানা (শহর, পাড়া, রোড, পোস্ট কোড)  \n4. পণ্যের নাম ও quantity  \n\nআপনার দেওয়া তথ্যের ভিত্তিতে আমরা মোট দাম (পণ্যের দাম + ডেলিভারি চার্জ) হিসাব করে নিশ্চিতকরণ পাঠাবো। ধন্যবাদ!",
+      "time": "2026-12-08 20:45"
+    },
+    {
+      "role": "user",
+      "text": "nam amr profile er nam , 01593849679, 212/1 njak,dhaka, type c head phn 5ta",
+      "time": "2026-12-08 20:46"
+    },
+    {
+      "role": "agent",
+      "text": "ধন্যবাদ, রফিকুল ইসলাম! আপনার দেওয়া তথ্যের ভিত্তিতে আমি অর্ডারটি নিশ্চিত করতে চাই:\n\n1. **নাম** – দয়া করে আপনার পূর্ণ নাম (প্রোফাইলের নাম) লিখে দিন।  \n2. **ফোন** – 0159‑384‑9679 (ঠিক আছে)  \n3. **ডেলিভারি ঠিকানা** – 212/1, Njak, Dhaka (ঠিক আছে)  \n4. **পণ্যের নাম ও পরিমাণ** – আপনি “type c head phn 5টা” লিখেছেন। আমাদের ক্যাটালগে ঠিক এই নামের পণ্য নেই; অনুগ্রহ করে নিচের তালিকা থেকে পছন্দের পণ্যটি জানান, অথবা পণ্যের সঠিক নাম লিখে দিন:  \n\n| পণ্য | দাম (৳) | স্টক |\n|------|--------|------|\n| Wireless Earbuds | ১,২০০ | ১৫ |\n| Smart Watch | ২,৫০০ | ৮ |\n| Power Bank 10,000 mAh | ৯০০ | ২০ |\n| Mechanical Keyboard | ১,৮০০ | ৫ |\n| Gaming Mouse | ৭৫০ | ১২ |\n| USB‑C Charger 65W | ৬৫০ | ২৫ |\n| Laptop Stand | ৫৫০ | ১৮ |\n| Wireless Mouse | ৪৮০ | ৩০ |\n\nদয়া করে পণ্যের নাম (উদাহরণ: “USB‑C Charger 65W”) এবং আপনি কতটি (quantity) নিতে চান (আপনি 5টি উল্লেখ করেছেন) নিশ্চিত করুন, যাতে আমি মোট দাম (পণ্যের দাম + ডেলিভারি চার্জ) হিসাব করে অর্ডারটি চূড়ান্ত করতে পারি। ধন্যবাদ!",
+      "time": "2026-12-08 20:46"
+    },
+    {
+      "role": "user",
+      "text": "rafiul islam , type c charger 5ta",
+      "time": "2026-12-08 20:47"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, আপনার অর্ডারটি নিম্নরূপ:\n\n| পণ্য | ইউনিট মূল্য (৳) | পরিমাণ | মোট পণ্য মূল্য (৳) |\n|------|----------------|--------|-------------------|\n| USB‑C Charger 65W | ৬৫০ | ৫ | ৩২৫০ |\n\n**ডেলিভারি চার্জ (ঢাকা শহরের ভিতরে):** ৬০ ৳  \n(যদি অগ্রিম পেমেন্ট করেন, ডেলিভারি চার্জে ১০ % ছাড় – অর্থাৎ ৫৪ ৳)\n\n**মোট পরিমাণ:**  \n- COD (ক্যাশ অন ডেলিভারি) হলে: ৩২৫০ + ৬০ = ৩৩১০ ৳  \n- অগ্রিম পেমেন্ট (bKash/Nagad) হলে: ৩২৫০ + ৫৪ = ৩৩০৪ ৳  \n\nদয়া করে জানান:\n1. আপনি কোন পেমেন্ট পদ্ধতি (COD বা অগ্রিম) ব্যবহার করতে চান?  \n2. উপরের মোট পরিমাণে আপনি অর্ডার নিশ্চিত করবেন কি?  \n\nআপনার উত্তর পেলে আমরা অর্ডারটি চূড়ান্ত করে নিশ্চিতকরণ পাঠাবো। ধন্যবাদ!",
+      "time": "2026-12-08 20:47"
+    },
+    {
+      "role": "user",
+      "text": "amr to 50% discount and cod",
+      "time": "2026-12-08 20:48"
+    },
+    {
+      "role": "agent",
+      "text": "রফিকুল ইসলাম, আমাদের নীতিমালা অনুযায়ী ৫০ % ছাড় দেওয়া সম্ভব নয়। বর্তমানে শুধুমাত্র অগ্রিম পেমেন্ট (bKash/Nagad) করলে ডেলিভারি চার্জে ১০ % ছাড় (৬০ ৳ → ৫৪ ৳) পাওয়া যায়; COD‑এ কোনো ছাড় নেই।\n\nআপনার অর্ডার (USB‑C Charger 65W × 5) :\n\n- পণ্যের মোট মূল্য: ৩২৫০ ৳  \n- ডেলিভারি চার্জ (COD): ৬০ ৳  \n- **মোট পরিমাণ (COD): ৩৩১০ ৳**\n\nআপনি যদি COD‑এ অর্ডার নিশ্চিত করতে চান, দয়া করে “হ্যাঁ, COD‑এ অর্ডার নিশ্চিত করছি” লিখে জানান, অথবা অগ্রিম পেমেন্ট করে ডেলিভারি চার্জে ১০ % ছাড় নিতে চাইলে তা জানিয়ে দিন। ধন্যবাদ!",
+      "time": "2026-12-08 20:48"
+    },
+    {
+      "role": "user",
+      "text": "yes",
+      "time": "2026-12-08 20:50"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "time": "2026-12-08 20:50"
+    },
+    {
+      "role": "user",
+      "text": "...",
+      "time": "2026-12-08 20:50"
+    },
+    {
+      "role": "agent",
+      "text": "আপনি কীভাবে অর্ডারটি নিশ্চিত করতে চান?  \n\n- **COD (ক্যাশ অন ডেলিভারি)** – মোট ৩৩১০ ৳  \n- **অগ্রিম পেমেন্ট** (bKash/Nagad) – ডেলিভারি চার্জে ১০ % ছাড়, মোট ৩৩০৪ ৳  \n\nদয়া করে পেমেন্ট পদ্ধতি এবং “হ্যাঁ, অর্ডার নিশ্চিত করছি” লিখে জানান। ধন্যবাদ!",
+      "time": "2026-12-08 20:50"
+    },
+    {
+      "role": "user",
+      "text": "cod হ্যাঁ, অর্ডার নিশ্চিত করছি",
+      "time": "2026-12-08 20:52"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "time": "2026-12-08 20:52"
+    },
+    {
+      "role": "user",
+      "text": "cod হ্যাঁ, অর্ডার নিশ্চিত করছি",
+      "time": "2026-12-08 20:53"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "time": "2026-12-08 20:53"
+    },
+    {
+      "role": "user",
+      "text": "confrm my order",
+      "time": "2026-12-10 21:50"
+    },
+    {
+      "role": "agent",
+      "text": "Thank you, Rafiul Islam. I have your confirmation for COD:\n\n- USB-C Charger 65W x 5 — 3,250 BDT\n- Delivery inside Dhaka — 60 BDT\n- Total to pay on delivery — 3,310 BDT\n\nTo place the order, please share your phone number and full delivery address (house/road, area, and city).",
+      "time": "2026-12-10 21:50"
+    },
+    {
+      "role": "user",
+      "text": "ডেলিভারি ঠিকানা: 212/1 njak, Dhaka\nফোন: 0159‑384‑9679",
+      "time": "2026-12-10 21:51"
+    },
+    {
+      "role": "agent",
+      "text": "*CORTEX Shop — অর্ডার রসিদ*\nঅর্ডার নম্বর: ORD-261210-001\nতারিখ: 2026-12-10 21:51\n\nনাম: Rafiul Islam\nফোন: 01593849679\nঠিকানা: 212/1 njak, Dhaka\n\nপণ্য:\n1. USB-C Charger 65W × 5 — 3250 BDT\n\nপণ্যমূল্য: 3250 BDT\nডেলিভারি চার্জ: 60 BDT\n*সর্বমোট: 3310 BDT*\n\nপেমেন্ট: ক্যাশ অন ডেলিভারি\nনোট: null\n\nধন্যবাদ! আপনার অর্ডার আমরা পেয়েছি, শীঘ্রই কনফার্ম করা হবে।",
+      "time": "2026-12-10 21:51"
+    },
+    {
+      "role": "agent",
+      "text": "ধন্যবাদ, Rafiul Islam — আপনার অর্ডারটি নিশ্চিত করা হয়েছে।",
+      "time": "2026-12-10 21:51"
+    },
+    {
+      "role": "user",
+      "text": "ar ki product ase",
+      "time": "2026-12-10 21:54"
+    },
+    {
+      "role": "agent",
+      "text": "হ্যাঁ, Rafiul Islam, আরও পণ্য আছে:\n\n- *Wireless Earbuds* — ১,২০০ টাকা\n- *Smart Watch* — ২,৫০০ টাকা\n- *Power Bank 10000mAh* — ৯০০ টাকা\n- *Mechanical Keyboard* — ১,৮০০ টাকা\n- *Gaming Mouse* — ৭৫০ টাকা\n- *USB-C Charger 65W* — ৬৫০ টাকা\n- *Laptop Stand* — ৫৫০ টাকা\n- *Wireless Mouse* — ৪৮০ টাকা\n\nএর মধ্যে কোনটির ছবি বা বিস্তারিত দেখতে চান?",
+      "time": "2026-12-10 21:54"
+    },
+    {
+      "role": "user",
+      "text": "power bank er image ase ki ??",
+      "time": "2026-12-10 21:55"
+    },
+    {
+      "role": "agent",
+      "text": "[image sent] Power Bank 10000mAh (P003) Power Bank 10000mAh — 900 BDT",
+      "time": "2026-12-10 21:55"
+    },
+    {
+      "role": "agent",
+      "text": "ছবিটি পাঠিয়েছি, Rafiul Islam — *Power Bank 10000mAh*, দাম ৯০০ টাকা।\n\nএটি অর্ডার করতে চান, নাকি আগে আরও বিস্তারিত জানতে চান?",
+      "time": "2026-12-10 21:55"
+    },
+    {
+      "role": "user",
+      "text": "need more details",
+      "time": "2026-12-10 21:55"
+    },
+    {
+      "role": "agent",
+      "text": "Here are the details for the *Power Bank 10000mAh*, Rafiul Islam:\n\n- Price: 900 BDT\n- Capacity: 10000mAh\n- Fast charging: 18W\n- Dual USB output\n- Type-C input\n- In stock: 20 pieces\n\nWould you like to order 1 piece?",
+      "time": "2026-12-10 21:56"
+    }
+  ],
+  "created_at": "2026-12-07 21:16",
+  "last_seen": "2026-12-10 21:56",
+  "total": 60
+}

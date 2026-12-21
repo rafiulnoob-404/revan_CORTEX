@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CORTEX</title>
+<link rel="icon" href="/static/assets/svg/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/static/assets/fonts/Alegreya.ttf?v=13" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/static/assets/fonts/Jost.ttf?v=13" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/static/assets/fonts/HindSiliguri.ttf?v=13" as="font" type="font/ttf" crossorigin>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"classic"}catch(e){}</script>
+<link rel="stylesheet" href="/static/css/app.css?v=13">
+</head>
+<body class="landing">
+
+<header class="topbar">
+  <button class="pill" id="btn-chats" type="button" title="Chat history" aria-label="Toggle chat history"><svg class="ic s" aria-hidden="true"><use href="/static/assets/icons/sprite.svg#s-term"/></svg><span class="button-label">Chats</span></button>
+  <div class="brand" aria-label="CORTEX"><img src="/static/assets/svg/logo.svg" alt=""><span class="brand-name">CORTEX</span></div>
+  <nav class="top-nav" aria-hidden="true"><a>Chat</a><a>Files</a><a>Preview</a></nav>
+  <span class="grow"></span>
+  <button class="pill" id="btn-files" type="button" title="Open or close files" aria-label="Open or close files"><svg class="ic s" aria-hidden="true"><use href="/static/assets/icons/sprite.svg#s-folder"/></svg><span class="button-label">Files</span></button>
+  <button class="pill" id="theme-btn" type="button" title="Switch theme" aria-label="Switch theme"><svg class="ic s" aria-hidden="true"><use href="/static/assets/icons/sprite.svg#s-eye"/></svg><span class="button-label" id="theme-name">Classic</span></button>
+  <button class="pill" id="orders-btn" type="button" title="Incoming orders" aria-label="Incoming orders"><svg class="ic s" aria-hidden="true"><use href="/static/assets/icons/sprite.svg#s-bag"/></svg><span class="button-label">Orders</span><span class="badge" id="orders-badge" hidden>0</span></button>
+  <button class="pill primary" id="new-btn" type="button" title="Start a new chat" aria-label="Start a new chat"><svg class="ic f" aria-hidden="true"><use href="/static/assets/icons/sprite.svg#f-add"/></svg><span class="button-label">New chat</span></button>
+</header>
+
+<div class="layout">
+<aside class="sidebar-left" id="side-left">
+  <div class="ws-head"><i></i> Chats <span class="grow"></span><button class="ibtn" id="btn-chats-close" title="Hide"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-back"/></svg></button></div>
+  <div class="chat-list" id="chat-list"></div>
+</aside>
+<main class="main-center" id="main">
+  <div class="deco" aria-hidden="true">
+    <img class="d1" src="/static/assets/svg/hero-code.svg" alt="">
+    <img class="d2" src="/static/assets/svg/hero-preview.svg" alt="">
+    <img class="d3" src="/static/assets/svg/hero-files.svg" alt="">
+    <img class="s s1" src="/static/assets/svg/spark.svg" alt=""><img class="s s2" src="/static/assets/svg/spark.svg" alt="">
+    <img class="s s3" src="/static/assets/svg/spark.svg" alt=""><img class="s s4" src="/static/assets/svg/spark.svg" alt="">
+  </div>
+
+  <div class="chat-container" id="chat-container"></div>
+  <button class="jump-bottom" id="jump-bottom" title="Jump to latest" hidden><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-down"/></svg> Latest</button>
+  <nav class="prompt-nav" id="prompt-nav" aria-label="Jump to prompt"></nav>
+  <div class="pn-tip" id="pn-tip"></div>
+
+  <section class="hero-top">
+    <div class="eyebrow"><i></i> Local agent workspace</div>
+    <h1 class="hero-title">Where <em>CORTEX<img src="/static/assets/svg/squiggle.svg" alt=""></em> starts building</h1>
+    <p class="hero-sub">Chat, run commands, create files — and preview everything live.</p>
+  </section>
+
+  <div class="input-wrapper">
+    <div class="input-box" id="input-box">
+      <button class="upload-btn" id="upload-btn" title="Attach"><svg class="ic f"><use href="/static/assets/icons/sprite.svg#f-attach_file"/></svg></button>
+      <input type="file" id="file-input" multiple style="display:none">
+      <select class="agent-select" id="agent-select" title="Agent"></select>
+      <textarea id="chat-input" rows="1" placeholder="Message the agent"></textarea>
+      <button class="stop-btn" id="stop-btn" title="Stop"><svg class="ic f"><use href="/static/assets/icons/sprite.svg#f-stop"/></svg></button>
+      <button class="send-btn" id="send-btn" title="Send"><svg class="ic f"><use href="/static/assets/icons/sprite.svg#f-send"/></svg></button>
+    </div>
+  </div>
+
+  <section class="hero-bottom">
+    <div class="chips">
+      <button class="chip" data-p="Build a landing page in HTML and CSS"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-code"/></svg> Build a website</button>
+      <button class="chip" data-p="Summarize the files in the workspace"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-file"/></svg> Read my files</button>
+      <button class="chip" data-p="Find and fix the bug in my script"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-bug"/></svg> Fix a bug</button>
+      <button class="chip" data-p="Run a Python script and show the output"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-term"/></svg> Run a script</button>
+    </div>
+    <div class="features">
+      <div class="feat"><div class="fi2"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-eye"/></svg></div><b>Live preview</b><span>HTML, Markdown, CSV and images open instantly.</span></div>
+      <div class="feat"><div class="fi2"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-term"/></svg></div><b>Runs commands</b><span>Bash on a dedicated Linux machine.</span></div>
+      <div class="feat"><div class="fi2"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-folder"/></svg></div><b>Workspace files</b><span>Everything the agent writes stays in one folder.</span></div>
+    </div>
+  </section>
+</main>
+
+<aside class="sidebar-right" id="side-right">
+  <section class="pane-list">
+    <div class="ws-head"><i></i> Workspace <span class="grow"></span><button class="ibtn" id="btn-refresh" type="button" title="Refresh files" aria-label="Refresh files"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-refresh"/></svg></button><button class="ibtn drawer-close" id="btn-files-close" type="button" title="Close files" aria-label="Close files"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-x"/></svg></button></div>
+    <div class="file-tree" id="file-tree"></div>
+  </section>
+  <section class="pane-view">
+    <div class="vbar">
+      <button class="ibtn" id="btn-list" title="All files"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-back"/></svg></button>
+      <div class="tab-strip" id="tab-strip"></div>
+      <button class="ibtn" id="btn-wide" title="Expand / shrink"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-wide"/></svg></button>
+    </div>
+    <div class="vtool">
+      <div class="seg-box" id="mode-box"></div>
+      <span class="grow"></span>
+      <button class="ibtn" id="btn-reload" title="Reload"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-refresh"/></svg></button>
+      <button class="ibtn" id="btn-copy" title="Copy"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-copy"/></svg></button>
+      <a class="ibtn" id="btn-open" target="_blank" rel="noopener" title="Open in new tab"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-ext"/></svg></a>
+      <button class="ibtn" id="btn-dl" title="Download"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-dl"/></svg></button>
+    </div>
+    <div class="view-body" id="view-body"></div>
+  </section>
+</aside>
+</div>
+
+<aside class="orders-panel" id="orders-panel" hidden aria-label="Incoming orders">
+  <div class="ws-head"><i></i> Orders
+    <select id="orders-filter" title="Filter by status"><option value="">All</option><option value="new">New</option><option value="confirmed">Confirmed</option><option value="shipped">Shipped</option><option value="delivered">Delivered</option><option value="cancelled">Cancelled</option></select>
+    <span class="grow"></span>
+    <button class="ibtn" id="orders-close" title="Close"><svg class="ic s"><use href="/static/assets/icons/sprite.svg#s-x"/></svg></button>
+  </div>
+  <div class="orders-list" id="orders-list"></div>
+</aside>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script defer src="/static/js/core.js?v=13"></script>
+<script defer src="/static/js/highlight.js?v=13"></script>
+<script defer src="/static/js/markdown.js?v=13"></script>
+<script defer src="/static/js/viewer.js?v=13"></script>
+<script defer src="/static/js/nav.js?v=13"></script>
+<script defer src="/static/js/chat.js?v=13"></script>
+<script defer src="/static/js/theme.js?v=13"></script>
+<script defer src="/static/js/orders.js?v=13"></script>
+</body>
+</html>
